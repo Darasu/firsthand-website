@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>For Senior Communities · Firsthand Stories</title>
-<meta name="description" content="Firsthand Stories for senior living communities: residents&rsquo; life stories recorded in their own voices, with photos, as a program your staff runs or we run for you.">
-<link rel="canonical" href="https://firsthandstories.app/communities/">
+<title>For Organizations · Firsthand Stories</title>
+<meta name="description" content="Firsthand Stories for churches, senior centers and senior living communities: your own team records life stories in the storytellers&rsquo; own voices, with their photos, on one yearly subscription.">
+<link rel="canonical" href="https://firsthandstories.app/organizations/">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Firsthand Stories">
-<meta property="og:title" content="For Senior Communities · Firsthand Stories">
-<meta property="og:description" content="Firsthand Stories for senior living communities: residents&rsquo; life stories recorded in their own voices, with photos, as a program your staff runs or we run for you.">
-<meta property="og:url" content="https://firsthandstories.app/communities/">
+<meta property="og:title" content="For Organizations · Firsthand Stories">
+<meta property="og:description" content="Firsthand Stories for churches, senior centers and senior living communities: your own team records life stories in the storytellers&rsquo; own voices, with their photos, on one yearly subscription.">
+<meta property="og:url" content="https://firsthandstories.app/organizations/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&amp;family=Playfair+Display:ital,wght@1,500&amp;display=swap">
 <link rel="stylesheet" href="/site.css">
 <style>
-  /* For Communities (#233): Apple-style bands, each a change of ground marking one idea; photos and screens show what the words say */
+  /* For Organizations (#233, renamed from For Communities in #265): Apple-style bands, each a change of ground marking one idea; photos and screens show what the words say */
   /* No glass sheet here: the bands run the full width instead */
   .hero-shot { margin: 32px 0 8px; }
   /* The opening screenshot fades up as the page opens */
@@ -30,6 +30,15 @@
   .why-pic .barzoom img { width: 240%; max-width: none; border-radius: 0; box-shadow: none; transform-origin: 0 0; }
   .why-row .quote { margin-top: 14px; font-family: Fraunces, Georgia, serif; font-style: italic; color: var(--muted); }
   .ways { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); list-style: none; padding: 0; }
+  /* #265: the organizations' top bar keeps each link on one line; on a phone Who It's For gives way (the section is just below the opening) */
+  .topbar nav a { white-space: nowrap; } @media (max-width: 520px) { .topbar nav .wide-only { display: none; } }
+  /* #265: the organizations' price, one card */
+  .plan-org { max-width: 560px; }
+  .plan-org .from { margin: 0; color: var(--muted); font-size: .9rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+  .plan-org .price { margin: 0 0 14px; font-size: 2.4rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; color: var(--fg); }
+  .plan-org .price span { font-size: 1rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+  .plan-org ul { margin: 0 0 14px; padding-left: 1.1em; color: var(--text); font-size: .97rem; } .plan-org li { margin-bottom: 6px; }
+  .plan-org .fine { margin: 0; color: var(--muted); font-size: .92rem; }
   .ways h3 { margin: 0 0 6px; font-size: 1.2rem; }
   .ways p { margin: 0; color: var(--text); }
   /* How the app works: the Timeline, its callouts lighting up one by one */
@@ -73,41 +82,52 @@
 <body class="bands">
 <header class="topbar">
   <div class="topbar-in">
-    <a class="mini-brand" href="/" aria-label="Firsthand Stories, home"><svg viewBox="110 360 805 328" aria-hidden="true" class="mark"><defs><linearGradient id="fhA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1024" y2="0"><stop offset="0.12" stop-color="#FFD58A"/><stop offset="0.5" stop-color="#FFB27A"/><stop offset="0.88" stop-color="#F07A7A"/></linearGradient></defs><path fill="url(#fhA)" d="M119 524L126 526L134 528L142 530L149 532L157 535L165 538L173 540L181 543L189 545L197 547L205 549L214 550L222 551L231 551L240 550L249 548L259 545L268 541L277 536L286 530L295 522L304 514L313 506L322 496L331 486L339 476L348 466L356 457L364 448L372 439L380 432L386 426L393 423L397 421L400 421L401 421L402 422L404 424L407 427L412 432L417 440L424 451L430 464L437 478L444 494L452 511L459 529L467 547L475 565L483 583L491 600L500 616L509 631L518 644L528 656L540 667L554 675L570 679L587 678L602 673L615 666L625 656L635 645L643 633L651 621L659 608L666 594L674 581L681 567L688 554L695 542L701 531L708 520L715 511L721 503L727 496L733 491L739 487L744 484L750 482L756 480L762 480L768 480L775 481L783 482L790 485L798 487L806 490L814 494L822 497L830 500L838 503L846 506L854 509L862 512L871 514L879 516L887 518L895 519L903 520L905 508L900 507L892 506L885 504L877 502L870 499L862 496L855 493L847 490L840 486L832 482L824 478L817 474L809 470L801 466L793 462L785 458L776 456L767 453L758 452L748 452L738 454L728 457L718 461L708 467L698 474L689 483L680 492L670 503L662 515L653 527L644 539L636 552L627 565L619 577L611 588L603 598L596 607L589 614L583 618L579 620L578 620L579 619L580 619L579 618L575 615L570 609L564 601L558 590L551 576L544 561L536 545L528 528L520 510L512 492L504 474L496 456L487 440L478 424L469 410L459 398L448 387L437 378L423 371L408 368L394 369L380 373L368 380L358 388L349 397L341 407L333 417L326 428L318 439L311 450L304 461L297 471L290 481L283 490L276 498L270 505L263 511L257 516L250 521L244 524L237 527L231 529L224 530L217 530L210 530L202 530L195 529L187 527L180 526L172 524L164 522L156 520L148 518L140 516L132 514L124 513L121 512Z"/></svg><span>Firsthand Stories</span></a>
-    <!-- #265: no links to the family packages' Pricing or the Holidays sale here, so organizations don't price themselves from them -->
-    <nav aria-label="Site"><ul><li><a href="/communities/" aria-current="page">For Communities</a></li></ul></nav>
+    <a class="mini-brand" href="/organizations/" aria-label="Firsthand Stories for Organizations"><svg viewBox="110 360 805 328" aria-hidden="true" class="mark"><defs><linearGradient id="fhA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1024" y2="0"><stop offset="0.12" stop-color="#FFD58A"/><stop offset="0.5" stop-color="#FFB27A"/><stop offset="0.88" stop-color="#F07A7A"/></linearGradient></defs><path fill="url(#fhA)" d="M119 524L126 526L134 528L142 530L149 532L157 535L165 538L173 540L181 543L189 545L197 547L205 549L214 550L222 551L231 551L240 550L249 548L259 545L268 541L277 536L286 530L295 522L304 514L313 506L322 496L331 486L339 476L348 466L356 457L364 448L372 439L380 432L386 426L393 423L397 421L400 421L401 421L402 422L404 424L407 427L412 432L417 440L424 451L430 464L437 478L444 494L452 511L459 529L467 547L475 565L483 583L491 600L500 616L509 631L518 644L528 656L540 667L554 675L570 679L587 678L602 673L615 666L625 656L635 645L643 633L651 621L659 608L666 594L674 581L681 567L688 554L695 542L701 531L708 520L715 511L721 503L727 496L733 491L739 487L744 484L750 482L756 480L762 480L768 480L775 481L783 482L790 485L798 487L806 490L814 494L822 497L830 500L838 503L846 506L854 509L862 512L871 514L879 516L887 518L895 519L903 520L905 508L900 507L892 506L885 504L877 502L870 499L862 496L855 493L847 490L840 486L832 482L824 478L817 474L809 470L801 466L793 462L785 458L776 456L767 453L758 452L748 452L738 454L728 457L718 461L708 467L698 474L689 483L680 492L670 503L662 515L653 527L644 539L636 552L627 565L619 577L611 588L603 598L596 607L589 614L583 618L579 620L578 620L579 619L580 619L579 618L575 615L570 609L564 601L558 590L551 576L544 561L536 545L528 528L520 510L512 492L504 474L496 456L487 440L478 424L469 410L459 398L448 387L437 378L423 371L408 368L394 369L380 373L368 380L358 388L349 397L341 407L333 417L326 428L318 439L311 450L304 461L297 471L290 481L283 490L276 498L270 505L263 511L257 516L250 521L244 524L237 527L231 529L224 530L217 530L210 530L202 530L195 529L187 527L180 526L172 524L164 522L156 520L148 518L140 516L132 514L124 513L121 512Z"/></svg><span>Firsthand Stories</span></a>
+    <!-- #265: the organizations' own top bar. No links to the family packages' Pricing or the Holidays sale, so organizations don't price themselves from them -->
+    <nav aria-label="Site"><ul><li class="wide-only"><a href="#who">Who It&rsquo;s For</a></li><li><a href="#how">How It Works</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#start">Contact</a></li></ul></nav>
   </div>
 </header>
 <main>
-  <h1 class="serif">Every resident has a story.<br>Keep it in their voice.</h1>
-  <p class="h1sub">Firsthand Stories gives senior living communities a simple way to record residents&rsquo; life stories, set their photos beside them, and share them privately with family.</p>
+  <nav class="doors" aria-label="Who it's for"><a href="/">For Your Family</a><a href="/organizations/" aria-current="page">For Your Organization</a></nav>
+  <h1 class="serif">Everyone you serve has a story.<br>Keep it in their voice.</h1>
+  <p class="h1sub">Firsthand Stories gives churches, senior centers and senior living communities a simple way to record life stories with their own team, set the photos beside them, and share them privately with family.</p>
   <div class="actions">
-    <a class="button" href="mailto:sales@firsthandstories.app?subject=Firsthand%20Stories%20for%20our%20community">Request a Conversation</a>
+    <a class="button" href="mailto:sales@firsthandstories.app?subject=Firsthand%20Stories%20for%20our%20organization">Request a Conversation</a>
     <a class="button secondary" href="tel:+17044128761">Call or Text (704) 412-8761</a>
   </div>
   <figure class="hero-shot rise"><img data-drift="hero" src="/images/app/sponsor-bar.jpg" width="1600" height="950" alt="A resident's story page with Maple Grove Senior Living's own logo and links in the bar across the top, and an old photo of his grandfather with a horse and buggy"></figure>
 
+  <section aria-labelledby="who">
+    <p class="eyebrow">Who it&rsquo;s for</p>
+    <h2 id="who" class="serif">Places that gather people.</h2>
+    <ul class="ways">
+      <li class="card"><h3>Churches</h3><p>A legacy ministry for your congregation. Your historian or volunteers record members&rsquo; stories, keep the church&rsquo;s own history in its people&rsquo;s voices, and give families something to keep.</p></li>
+      <li class="card"><h3>Senior Centers</h3><p>A program members look forward to, beside your classes and clubs. Staff or volunteers record stories in a quiet room, members bring their photos, and families hear them on any phone.</p></li>
+      <li class="card"><h3>Senior Living</h3><p>Resident engagement that families notice. Life-enrichment staff record residents&rsquo; stories, new caregivers learn who they care for, and every story page carries your community&rsquo;s name.</p></li>
+    </ul>
+  </section>
+
   <section class="band paper" aria-labelledby="why">
-    <p class="eyebrow">Why communities do it</p>
+    <p class="eyebrow">Why organizations do it</p>
     <h2 id="why" class="serif">Stories that bring people closer.</h2>
     <div class="why">
       <div class="why-row"><div class="why-pic"><img class="print" data-drift="8" src="/images/gano-waltjune_2-lg.jpg" width="967" height="1000" loading="lazy" alt="An old photograph of a young couple"></div>
-        <div><h3>Residents feel known.</h3><p>An hour spent telling your life to someone who really listens is one of the best hours of a week. Residents choose the stories and the photos; they hear themselves taken seriously.</p></div></div>
+        <div><h3>People feel known.</h3><p>An hour spent telling your life to someone who really listens is one of the best hours of a week. Storytellers choose the stories and the photos; they hear themselves taken seriously.</p></div></div>
       <div class="why-row"><div class="why-pic"><img class="phone" data-drift="-6" src="/images/page-phone.png" width="340" height="700" loading="lazy" alt="A story page on a phone, playing a chapter beside its photo"></div>
-        <div><h3>Families stay close.</h3><p>Children and grandchildren hear the stories in the resident&rsquo;s own voice, chapter by chapter, beside the photos, on any phone. No app to install, nothing to sign up for.</p></div></div>
+        <div><h3>Families stay close.</h3><p>Children and grandchildren hear the stories in their own voice, chapter by chapter, beside the photos, on any phone. No app to install, nothing to sign up for.</p></div></div>
       <div class="why-row"><div class="why-pic"><span class="paper"><img src="/images/app/interview-light.jpg" width="750" height="1000" loading="lazy" alt="A finished interview in the app: chapters with photos and the transcript"></span></div>
-        <div><h3>Staff know who they care for.</h3><p>A story page tells a new caregiver more than a chart can: where someone grew up, what they did for a living, who they loved. Better conversations start on day one.</p></div></div>
+        <div><h3>Your team knows who they serve.</h3><p>A story page tells a new caregiver, pastor or volunteer more than a file can: where someone grew up, what they did for a living, who they loved. Better conversations start on day one.</p></div></div>
       <div class="why-row"><div class="why-pic"><span class="barzoom"><img src="/images/app/sponsor-bar.jpg" width="1600" height="950" loading="lazy" alt="Close up of the story page's top bar: Maple Grove Senior Living's logo, Resident Stories, and its Lifestyle, Dining and Contact links"></span></div>
-        <div><h3>Your name on every story.</h3><p>Resident Stories feels like a natural part of your own website: your logo, your links and your name in the bar across the top of every story page. Families share them with friends, and every share is a warm introduction to your community.</p></div></div>
+        <div><h3>Your name on every story.</h3><p>Your story pages feel like a natural part of your own website: your logo, your links and your name in the bar across the top of every story page. Families share them with friends, and every share is a warm introduction to your organization.</p></div></div>
     </div>
   </section>
 
   <section aria-labelledby="ways">
     <p class="eyebrow">Two ways to run it</p>
-    <h2 id="ways" class="serif">Your team, or ours.</h2>
+    <h2 id="ways" class="serif">Your team, or their families.</h2>
     <ul class="ways">
-      <li class="card"><h3>Your team records</h3><p>We set your activities or life-enrichment staff up with the Firsthand app and a pair of small microphones, train them in an afternoon, and support them as they go. Your community owns the program and the recordings.</p></li>
-      <li class="card"><h3>We record for you</h3><p>We come to your community on a schedule, sit down with residents one by one, scan their photos and deliver each story ready to share. Nothing for your staff to learn.</p></li>
+      <li class="card"><h3>Your team records</h3><p>We set your staff or volunteers up with the Firsthand app and a pair of small microphones, train them in an afternoon, and support them as they go. You own the program and the recordings.</p></li>
+      <li class="card"><h3>Families record on a visit</h3><p>Offer it to families when they visit: a son or granddaughter sits down with your iPad, and the questions are ready. Families can add their own questions and photos ahead of time on a private prep page.</p></li>
     </ul>
   </section>
 
@@ -122,33 +142,51 @@
     </div>
     <div class="appshots">
       <figure><span class="paper"><img src="/images/app/template-light.jpg" width="750" height="1000" loading="lazy" alt="A question list grouped into Early Life, Young Adulthood, Work, Family and Reflections"></span><figcaption>Your questions, grouped into stories. Skip, reorder or add your own; families can send theirs ahead of time.</figcaption></figure>
-      <figure><span class="paper"><img src="/images/app/interview-light.jpg" width="750" height="1000" loading="lazy" alt="A finished interview: chapters with their photos and the transcript beneath each"></span><figcaption>One tap per question as it&rsquo;s asked, so every answer is its own chapter. Pause when a resident tires and pick up another day.</figcaption></figure>
+      <figure><span class="paper"><img src="/images/app/interview-light.jpg" width="750" height="1000" loading="lazy" alt="A finished interview: chapters with their photos and the transcript beneath each"></span><figcaption>One tap per question as it&rsquo;s asked, so every answer is its own chapter. Pause when someone tires and pick up another day.</figcaption></figure>
       <figure><span class="paper"><img src="/images/app/home-light.jpg" width="750" height="1000" loading="lazy" alt="The home screen: templates to start an interview, and the recorded interviews"></span><figcaption>Start an interview in one tap. Transcripts are written on the device, with long pauses and filler words tidied.</figcaption></figure>
     </div>
   </section>
 
   <section aria-labelledby="receive">
-    <p class="eyebrow">What residents and families receive</p>
+    <p class="eyebrow">What storytellers and families receive</p>
     <h2 id="receive" class="serif">A life story to keep.</h2>
     <ul class="receive">
-      <li class="wide"><img data-drift="5" src="/images/page-desktop.png" width="1158" height="600" loading="lazy" alt="A story page's opening: an old photo, the storyteller's name, a short summary of their life story, and a Begin Listening button"><div><h3>A private story page</h3><p>Their life story in their own voice, a chapter for every question, their photos scanned and set beside the moments they belong to. Shared only with the people they choose.</p></div></li>
-      <li><img src="/images/keep-audio.png" width="631" height="349" loading="lazy" alt=""><h3>Audio</h3><p>Every chapter, in the resident&rsquo;s own voice. Plays anywhere.</p></li>
+      <li class="wide"><img data-drift="5" src="/images/page-desktop.png" width="1158" height="600" loading="lazy" alt="A story page's opening: an old photo, the storyteller's name, a short summary of their life story, and a Begin Listening button"><div><h3>A private story page</h3><p>Their life story in their own voice, a chapter for every question, their photos set beside the moments they belong to. Shared only with the people they choose.</p></div></li>
+      <li><img src="/images/keep-audio.png" width="631" height="349" loading="lazy" alt=""><h3>Audio</h3><p>Every chapter, in their own voice. Plays anywhere.</p></li>
       <li><img src="/images/keep-video.png" width="633" height="349" loading="lazy" alt=""><h3>Video slideshow</h3><p>Their voice over their photos, for family gatherings.</p></li>
-      <li><img src="/images/keep-booklet.png" width="630" height="349" loading="lazy" alt=""><h3>Transcript and booklet</h3><p>Every word in print beside every photo, and a hardcover book if they&rsquo;d like one.</p></li>
+      <li><img src="/images/keep-booklet.png" width="630" height="349" loading="lazy" alt=""><h3>Transcript and booklet</h3><p>Every word in print beside every photo, ready to print and keep.</p></li>
     </ul>
+  </section>
+
+  <!-- #265: organizations buy a yearly subscription for their own team, never the family packages' price per storyteller -->
+  <section class="band paper" aria-labelledby="pricing">
+    <p class="eyebrow">Pricing</p>
+    <h2 id="pricing" class="serif">One yearly subscription.</h2>
+    <p class="sub serif-line">For your whole organization, not a price per person.</p>
+    <div class="card plan-org">
+      <p class="from">From</p>
+      <p class="price">$2,400<span> a year</span></p>
+      <ul>
+        <li>The Firsthand app for your team&rsquo;s iPads, iPhones and Macs</li>
+        <li>Story pages on the web under your name, shared privately with families</li>
+        <li>Prep pages, so families can send questions and photos ahead of time</li>
+        <li>Training for your team, and support as you go</li>
+      </ul>
+      <p class="fine">The price depends on the size of your organization. We&rsquo;ll tailor a plan on a free 20&#8209;minute call.</p>
+    </div>
   </section>
 
   <section class="closing" aria-labelledby="start">
     <h2 id="start" class="serif">Let&rsquo;s talk.</h2>
-    <p>We&rsquo;ll tailor a program and a price to the size of your&nbsp;community.<br>Start with a free 20&#8209;minute&nbsp;call.</p>
+    <p>Subscriptions from $2,400 a year, tailored to the size of your&nbsp;organization.<br>Start with a free 20&#8209;minute&nbsp;call.</p>
     <div class="actions">
-      <a class="button" href="mailto:sales@firsthandstories.app?subject=Firsthand%20Stories%20for%20our%20community">Request a Conversation</a>
+      <a class="button" href="mailto:sales@firsthandstories.app?subject=Firsthand%20Stories%20for%20our%20organization">Request a Conversation</a>
       <a class="button secondary" href="tel:+17044128761">Call or Text (704) 412-8761</a>
     </div>
   </section>
 
   <footer>
-    <p><a href="/">Firsthand Stories</a><a href="/communities/">For Senior Communities</a><a href="mailto:dallas@firsthandstories.app">Contact</a></p>
+    <p><a href="/organizations/">Firsthand Stories for Organizations</a><a href="/">For Families</a><a href="/privacy/">Privacy Policy</a><a href="mailto:dallas@firsthandstories.app">Contact</a></p>
     <p>© 2026 Firsthand Stories</p>
   </footer>
 </main>

@@ -180,3 +180,11 @@ main a:not(.button):hover { text-decoration-thickness: 2px; }
   .band .grid > .card, .band .plans > .card { box-shadow: none; }
   .closing p { text-wrap: balance; }
   @media (max-width: 520px) { .band { padding-block: 48px; } }
+
+/* #265: two front doors, For Your Family and For Your Organization, as a segmented switch at the top of Home and of For Organizations */
+  .doors { display: flex; width: fit-content; max-width: 100%; margin: 4px auto 20px; padding: 4px; gap: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); }
+  .doors a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 999px; color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 600; text-align: center; line-height: 1.2; }
+  .doors a:hover { color: var(--fg); }
+  .doors a[aria-current] { background: var(--fg); color: var(--bg); }
+  @media (max-width: 400px) { .doors a { padding: 0 12px; font-size: .85rem; } }
+  .orgs-note { margin: -2px 0 20px; color: var(--muted); font-size: .95rem; }

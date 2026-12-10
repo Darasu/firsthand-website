@@ -2,8 +2,11 @@
 /stories / 301
 /christmas/ /holidays/ 301
 /christmas /holidays/ 301
-/facilities/ /communities/ 301
-/facilities /communities/ 301
-# The community flier's QR code and printed address (Nov 17, 2026): the For Communities page, served at /c so Web Analytics counts flier visits on their own
-/c /communities/ 200
-/c/ /communities/ 200
+/facilities/ /organizations/ 301
+/facilities /organizations/ 301
+# #265: For Communities became For Organizations (Dec 10, 2026)
+/communities/ /organizations/ 301
+/communities /organizations/ 301
+# The community flier's QR code and printed address (Nov 17, 2026): the For Organizations page (For Communities until #265), served at /c so Web Analytics counts flier visits on their own
+/c /organizations/ 200
+/c/ /organizations/ 200
