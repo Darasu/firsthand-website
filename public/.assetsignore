@@ -1,0 +1,2 @@
+# Files in public/ that wrangler deploy leaves out (#265: macOS Finder files were being published)
+.DS_Store
